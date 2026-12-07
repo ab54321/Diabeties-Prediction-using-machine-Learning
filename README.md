@@ -1,99 +1,53 @@
-# 📱 Mobile Sales Analysis Using Machine Learning
+# 📊 Diabeties Prediction Using Machine learning
 
-## 📌 Project Overview
+## 📌 Project Overview  
+Diabetes Prediction project using Python and machine learning to predict the likelihood of diabetes based on health parameters. Performed data preprocessing, feature selection, and model building using libraries like Pandas, NumPy, and Scikit-learn to support early diagnosis and better healthcare decisions.
 
-The Mobile Sales Analysis Using Machine Learning project focuses on analyzing mobile phone sales data and applying machine learning techniques to identify sales trends, understand customer purchasing behavior, and predict future sales performance.
+---
 
-The project combines data analytics, data visualization, and predictive modeling to transform raw sales data into meaningful business insights. It aims to help businesses understand product performance, identify popular mobile brands, forecast sales, and make data-driven decisions.
+## 🎯 Objectives
+- Build a machine learning model to predict diabetes based on health parameters
+- Analyze key medical factors influencing diabetes risk
+- Perform data preprocessing and handle missing values
+- Improve early detection for better healthcare decisions
 
-## 🎯 Project Objectives
+---
 
-- Analyze historical mobile sales data.
-- Identify top-performing mobile brands and models.
-- Understand customer purchasing patterns.
-- Predict future mobile sales using machine learning.
-- Analyze revenue and monthly sales trends.
-- Identify important factors influencing mobile sales.
-- Support business planning and inventory management.
+## 🔍 Key Analysis 
+- Data Cleaning: Handle missing and inconsistent values
+- Feature Analysis: Glucose, BMI, Age, Blood Pressure, Insulin
+- Correlation Analysis: Identify relationships between health factors
+- Model Building: Train models like Apply All Algorithm Like Regression, Decision Tree and Random Forest and other
+- Model Evaluation: Check accuracy, precision, recall, confusion matrix
 
-## 🛠️ Tools & Technologies
+---
 
-- **Python:** Programming and data analysis.
-- **Pandas:** Data manipulation and preprocessing.
-- **NumPy:** Numerical computations.
-- **Matplotlib & Seaborn:** Data visualization.
-- **Scikit-learn:** Machine learning model development.
-- **Jupyter Notebook:** Model development and experimentation.
-- **Power BI:** Interactive sales dashboards (if integrated).
+## 🛠️ Tech Stack  
 
-## 🔍 Project Workflow
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+- Jupyter Notebook 
+---
 
-### 1. Data Collection
-Collect historical mobile sales data containing product details, prices, brands, sales quantities, and transaction information.
+## 📈 Insights & Business Impact
 
-### 2. Data Preprocessing
-- Handle missing values.
-- Remove duplicate records.
-- Convert data types.
-- Encode categorical variables.
-- Prepare data for machine learning.
+- Identified glucose and BMI as major factors affecting diabetes
+- Helps in early prediction and preventive healthcare
+- Supports doctors in faster decision-making
+- Can be used in healthcare apps for risk assessment
+- Improves patient awareness and reduces long-term treatment costs
 
-### 3. Exploratory Data Analysis (EDA)
-- Analyze sales and revenue trends.
-- Identify popular mobile brands.
-- Compare product performance.
-- Explore customer purchasing patterns.
-- Visualize important sales insights.
+---
 
-### 4. Feature Engineering
-Select and create relevant features that can help improve machine learning model performance.
+Abhishek Bakare
 
-### 5. Machine Learning Model Development
-Apply suitable machine learning algorithms for sales prediction, such as:
+Aspiring Machine Learning Engineer | Python | SQL | Data Analytics |
 
-- Linear Regression
-- Decision Tree Regressor
-- Random Forest Regressor
+---
 
-### 6. Model Evaluation
-Evaluate model performance using appropriate metrics:
+⭐ If you found this project interesting, consider giving the repository a star!
 
-- Mean Absolute Error (MAE)
-- Mean Squared Error (MSE)
-- Root Mean Squared Error (RMSE)
-- R² Score
-
-### 7. Business Insights
-Interpret model predictions and analytical findings to support business decision-making.
-
-## 📊 Key Analysis Areas
-
-- Brand-wise sales analysis.
-- Model-wise sales performance.
-- Monthly and yearly sales trends.
-- Revenue and profit analysis (if profit data is available).
-- Customer purchasing behavior.
-- Sales forecasting and prediction.
-
-## 💡 Expected Business Benefits
-
-- Forecast future mobile sales.
-- Identify high-demand mobile products.
-- Improve inventory planning.
-- Understand customer preferences.
-- Support marketing and pricing strategies.
-- Improve business decision-making through predictive analytics.
-
-## 🚀 Future Enhancements
-
-- Develop an interactive Power BI dashboard.
-- Deploy the machine learning model using Flask or Streamlit.
-- Integrate real-time sales data.
-- Explore advanced forecasting algorithms.
-- Build a recommendation system for mobile products.
-
-## 👩‍💻 Author
-
-**Aarti Bakare**
-
-Aspiring Data Analyst | Python | Machine Learning | Power BI | SQL | Data Visualization
+---
